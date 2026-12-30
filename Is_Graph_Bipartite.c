@@ -1,4 +1,5 @@
-// Check 
+// https://leetcode.com/problems/is-graph-bipartite/?envType=problem-list-v2&envId=graph
+// Regular 2-color algorithm, using the definition of a bipartite graph.
 
 void dfs(int u, int **graph, int *has_ans, int *degree,
          int *visited, int *color, int cur_color) {
