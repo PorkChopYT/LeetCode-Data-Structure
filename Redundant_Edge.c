@@ -1,7 +1,6 @@
 // https://leetcode.com/problems/redundant-connection/description/?envType=problem-list-v2&envId=union-find
 // Use DSU, and for find(v) = find(u), it forms a cycle, and just report that edge.
 
-
 /**
  * Note: The returned array must be malloced, assume caller calls free().
  */
