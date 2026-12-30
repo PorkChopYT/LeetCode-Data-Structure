@@ -1,8 +1,6 @@
 // https://leetcode.com/problems/ugly-number-ii/?envType=problem-list-v2&envId=hash-table
 // Since the 1690th ugly number does not exceed 2^31-1, therefore, do recursion should be fine.
 
-const int INT_MAX = 2147483647;
-
 // Calculate 2^a * 3^b * 5^c.
 // Return -1 if the result exceeds INT_MAX.
 int cal(int a, int b, int c) {
