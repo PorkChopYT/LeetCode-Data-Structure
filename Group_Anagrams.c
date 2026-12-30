@@ -1,3 +1,4 @@
+// https://leetcode.com/problems/group-anagrams/description/?envType=problem-list-v2&envId=hash-table
 // Use trie. It is a tree structure storing the prefix of a string.
 // Sort each string, if two string are the same, they will reach the same node; therefore, we can group them together.
 // This could also be solved using hash.
