@@ -11,7 +11,7 @@ int count(int cand, int *nums, int *numsSize){
 }
 
 int findKthLargest(int* nums, int numsSize, int k) {
-    int l_bound= = -10000, r_bound = 10000;
+    int l_bound = -10000, r_bound = 10000;
     while(l_bound < r_bound){
         int mid = l_bound+(r_bound-l_bound)/2;
         if(count(mid, nums, &numsSize) >= k) l_bound = mid+1; 
