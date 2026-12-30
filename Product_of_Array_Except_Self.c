@@ -1,4 +1,6 @@
 // https://leetcode.com/problems/product-of-array-except-self/description/
+// Build prefix and suffix array, and observe that the answer is pre[i-1]*suf[i+1].
+
 // Note: The returned array must be malloced, assume caller calls free().
 
 int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
